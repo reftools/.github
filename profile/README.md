@@ -53,6 +53,19 @@
   </tr>
   <tr>
     <td width="110" align="center" valign="middle">
+      <a href="https://github.com/reftools/reflint">
+        <img src="./assets/reflint-icon.png" alt="reflint app icon" width="84" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/reftools/reflint"><strong><code>reflint</code></strong></a>
+      &nbsp;<img src="https://img.shields.io/badge/Status-Ready-1E60B8?style=flat-square" alt="Ready" />
+      <br />
+      <strong>Linter, integrity checker, &amp; formatter for LaTeX research documents</strong> — verifies citations against BibTeX and reading notes, checks cross-references and academic prose, auto-fixes issues, and formats <code>.tex</code> files.
+    </td>
+  </tr>
+  <tr>
+    <td width="110" align="center" valign="middle">
       <a href="https://github.com/reftools/refcheck">
         <img src="./assets/refcheck-icon.png" alt="refcheck app icon" width="84" />
       </a>
@@ -74,7 +87,8 @@
 flowchart LR
     A["refspace\n(Workspace Template)"] --> B["refman\n(PDFs & Lockfile)"]
     B --> C["refgraph\n(Alignment Graph)"]
-    C --> D["refcheck\n(Originality Check)"]
+    C --> D["reflint\n(Document Linter & Formatter)"]
+    D --> E["refcheck\n(Originality Check)"]
 ```
 
 ---
